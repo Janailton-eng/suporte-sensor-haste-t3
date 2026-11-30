@@ -1,6 +1,7 @@
 Este é o meu desafio da trilha T3 (Modelagem 3D e fabricação digital). A ideia é prender um sensor ultrassônico HC-SR04 numa haste de campo sem depender de braçadeira improvisada ou fita. Como cada lugar usa uma haste diferente, deixei o diâmetro como parâmetro: é só informar o valor e o script gera o STL certo (já deixei prontos os de 12, 16, 20, 25 e 32 mm).
 
-![Vistas do modelo no Tinkercad](<img width="1330" height="1262" alt="02_vistas_tinkercad" src="https://github.com/user-attachments/assets/3504a808-b4b3-4f5a-abbd-772e8567cdd0" />)
+![Vistas do modelo no Tinkercad]
+<img width="1330" height="1262" alt="02_vistas_tinkercad" src="https://github.com/user-attachments/assets/3504a808-b4b3-4f5a-abbd-772e8567cdd0" />
 
 **Ficha rápida**
 
