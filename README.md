@@ -46,7 +46,7 @@ A partir dessas dimensões, foram representadas as principais vistas do componen
 - Região destinada à fixação na haste.
 
 <p align="center">
-  <img width="650" alt="Croqui manual com as dimensões do sensor HC-SR04" src="https://github.com/user-attachments/assets/4a8a2459-691b-495e-8893-bec7262bd523" />
+  <img width="1147" height="1600" alt="image" src="https://github.com/user-attachments/assets/4f5eba95-86a3-4238-b3cb-47e993cd5528" />
 </p>
 
 ### 2.2. Concepção mecânica
