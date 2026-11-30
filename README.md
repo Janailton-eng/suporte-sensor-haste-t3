@@ -1,4 +1,3 @@
-
 # T3 — Suporte para fixação de sensor em haste de campo
 
 Este é o meu desafio da trilha T3 (Modelagem 3D e fabricação digital). A ideia é prender um sensor ultrassônico HC-SR04 numa haste de campo sem depender de braçadeira improvisada ou fita.
@@ -56,10 +55,9 @@ A imagem abaixo foi criada com auxílio de inteligência artificial para ilustra
 
 Como não estava em posse do sensor no momento de preparar esta apresentação, não foi possível fotografar o conjunto completo montado. A imagem é ilustrativa e não substitui a validação física dos encaixes.
 
-<!-- Adicione aqui a imagem gerada por IA, mantendo as demais imagens do README. -->
+<img width="1448" height="1086" alt="Sensor ultrassônico com proteção em campo" src="https://github.com/user-attachments/assets/eb149362-fa39-448c-acb6-af5fecaaf213" />
 
-![Representação ilustrativa gerada por IA do suporte com sensor HC-SR04, aba de proteção e fixação na haste](imagens/07_representacao_ia_campo.png)
-
+Representação ilustrativa gerada por IA do suporte com sensor HC-SR04, aba de proteção e fixação na haste
 ### 4. Modelagem
 
 O modelo é paramétrico, feito em Python (`suporte_sensor_param.py`). O diâmetro da haste (`--haste`) e as medidas do sensor (`PCB_L`, `PCB_A`, `TRANSDUTOR_D`, `TRANSDUTOR_ESP` e as folgas) ficam no começo do script.
