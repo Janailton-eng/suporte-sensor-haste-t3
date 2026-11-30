@@ -82,8 +82,10 @@ O suporte foi impresso com o eixo da haste na vertical, ou seja, o anel "em pé"
 
 **Timelapse da impressão:**
 
-<!-- Para o vídeo tocar aqui: edite este arquivo no GitHub, apague esta linha de comentário
-     e arraste o arquivo .mp4 (até 10 MB) para este ponto. O GitHub insere o link sozinho. -->
+
+https://github.com/user-attachments/assets/efb8b04c-c516-4cca-891f-07671c2cf53c
+
+
 
 ### 7. Conferência das dimensões
 
