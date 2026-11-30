@@ -1,6 +1,5 @@
 Este é o meu desafio da trilha T3 (Modelagem 3D e fabricação digital). A ideia é prender um sensor ultrassônico HC-SR04 numa haste de campo sem depender de braçadeira improvisada ou fita. Como cada lugar usa uma haste diferente, deixei o diâmetro como parâmetro: é só informar o valor e o script gera o STL certo (já deixei prontos os de 12, 16, 20, 25 e 32 mm).
 
-![Vistas do modelo no Tinkercad]
 <img width="1330" height="1262" alt="02_vistas_tinkercad" src="https://github.com/user-attachments/assets/3504a808-b4b3-4f5a-abbd-772e8567cdd0" />
 
 **Ficha rápida**
@@ -32,6 +31,9 @@ O croqui à mão, as medições do sensor, o esboço e a visualização no Tinke
 Comecei no papel: medi o módulo com paquímetro (**45,7 mm × 18,8 mm**), desenhei a vista frontal do sensor com os dois transdutores, a vista da bandeja com as ranhuras em U, uma isométrica e a zona de fixação na haste.
 
 ![Croqui à mão com as medidas do HC-SR04](imagens/01_croqui_e_medidas.jpg)
+
+<img width="1133" height="1600" alt="image" src="https://github.com/user-attachments/assets/4a8a2459-691b-495e-8893-bec7262bd523" />
+
 
 ### 2. Conceito
 
@@ -82,6 +84,9 @@ O suporte foi impresso com o eixo da haste na vertical, ou seja, o anel "em pé"
 ![Impressão em andamento](imagens/04_impressao_em_andamento.jpg)
 
 ![Detalhe da impressão: suporte e aba](imagens/05_impressao_detalhe.jpg)
+
+<img width="787" height="1400" alt="04_impressao_em_andamento" src="https://github.com/user-attachments/assets/255214c8-60aa-4856-ae74-c389f9e4cf89" />
+
 
 **Timelapse da impressão:**
 
