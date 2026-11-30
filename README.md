@@ -161,7 +161,7 @@ Na mesma placa foram posicionados o suporte para haste de 20 mm e a aba de prote
 Na pré-visualização do fatiador, a aba aparece posicionada verticalmente ao lado do suporte, atingindo aproximadamente 50,3 mm de altura.
 
 <p align="center">
-  <img width="900" alt="Parâmetros e pré-visualização do fatiamento" src="https://github.com/user-attachments/assets/37c6434b-47cb-4f70-a234-5f90849029b9" />
+  <img width="1366" height="664" alt="image" src="https://github.com/user-attachments/assets/8956a30e-e534-44eb-b938-401799b0b27b" />
 </p>
 
 ---
