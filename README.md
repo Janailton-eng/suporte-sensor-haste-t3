@@ -10,7 +10,6 @@ Usei o Claude (Anthropic) neste desafio, e quero deixar claro onde:
 
 - **Fixação:** a solução de prender na haste com um anel com fenda, apertado por parafuso M4 e porca embutida, veio de sugestão da IA.
 - **Proteção:** a aba removível contra chuva e sol, com rampa a 45°, também veio de sugestão da IA.
-- **Modelo e arquivos:** a IA também escreveu o script paramétrico em Python, gerou os STLs e as imagens de prévia e fez o primeiro rascunho das justificativas de impressão (orientação, material e preenchimento).
 - **Tinkercad:** usei o Tinkercad para visualizar e esboçar o modelo, e as imagens das vistas acima vêm dele.
 
 A peça ainda não foi impressa, então o que está aqui foi conferido só no computador.
