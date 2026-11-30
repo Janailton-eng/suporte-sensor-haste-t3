@@ -115,12 +115,6 @@ Com a peça pronta, conferi as medidas com o paquímetro. A foto mostra uma dess
 - O HC-SR04 encaixou na bandeja e os transdutores entraram nas ranhuras: **[PREENCHER: sim/não, e a folga]**
 - O anel fecha e trava na haste com o parafuso M4: **[PREENCHER: diâmetro de haste testado]**
 
-## Arquivos
-
-- `suporte_sensor_param.py`: arquivo-fonte, gera o STL a partir do diâmetro da haste.
-- `suporte_haste_12mm.stl`, `16mm`, `20mm`, `25mm` e `32mm`: suportes já gerados.
-- `aba_protecao.stl`: aba de proteção.
-- `imagens/`: croqui, vistas, fatiador e fotos da impressão.
 
 Para gerar outro diâmetro, por exemplo 18 mm:
 
@@ -133,4 +127,3 @@ python3 suporte_sensor_param.py --haste 18
 
 - Testar em campo, com sol e chuva, para ver se o PETG e a aba seguram bem.
 - Ajustar as folgas do script conforme o que as medições da peça impressa mostraram.
-- Adaptar a bandeja para um sensor de umidade, mudando só as medidas do sensor no script.
