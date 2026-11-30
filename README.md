@@ -1,5 +1,3 @@
-
-
 Este é o meu desafio da trilha T3 (Modelagem 3D e fabricação digital). A ideia é prender um sensor ultrassônico HC-SR04 numa haste de campo sem depender de braçadeira improvisada ou fita. Como cada lugar usa uma haste diferente, deixei o diâmetro como parâmetro: é só informar o valor e o script gera o STL certo (já deixei prontos os de 12, 16, 20, 25 e 32 mm).
 
 ![Vistas do modelo no Tinkercad](imagens/02_vistas_tinkercad.png)
@@ -59,7 +57,8 @@ Saída em STL, um arquivo por diâmetro de haste, mais o `aba_protecao.stl`, que
 ![Parâmetros e pré-visualização no fatiador](<img width="1364" height="653" alt="03_parametros_fatiador" src="https://github.com/user-attachments/assets/f54eda69-f96c-453c-b1af-ec67466428fc" />
 )
 
-<img width="1364" height="653" alt="03_parametros_fatiador" src="https://github.com/user-attachments/assets/37c6434b-47cb-4f70-a234-5f90849029b9" /># T3 — Suporte para fixação de sensor em haste de campo
+<img width="1364" height="653" alt="03_parametros_fatiador" src="https://github.com/user-attachments/assets/37c6434b-47cb-4f70-a234-5f90849029b9" />
+# T3 — Suporte para fixação de sensor em haste de campo
 
 | Parâmetro | Valor |
 |---|---|
