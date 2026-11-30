@@ -35,7 +35,7 @@ Para representar a montagem completa em campo, também utilizei IA generativa na
 
 Comecei no papel: medi o módulo com paquímetro (45,7 mm × 18,8 mm), desenhei a vista frontal do sensor com os dois transdutores, a vista da bandeja com as ranhuras em U, uma isométrica e a zona de fixação na haste.
 
-![Croqui à mão com as medidas do HC-SR04](imagens/01_croqui_e_medidas.jpg)
+Croqui à mão com as medidas do HC-SR04]
 
 <img width="1133" height="1600" alt="image" src="https://github.com/user-attachments/assets/4a8a2459-691b-495e-8893-bec7262bd523" />
 
@@ -72,7 +72,7 @@ Saída em STL, um arquivo por diâmetro de haste, mais o `aba_protecao.stl`, que
 
 ### 6. Fatiamento
 
-![Parâmetros e pré-visualização no fatiador](<img width="1364" height="653" alt="03_parametros_fatiador" src="https://github.com/user-attachments/assets/f54eda69-f96c-453c-b1af-ec67466428fc" />)
+Parâmetros e pré-visualização no fatiador
 
 <img width="1364" height="653" alt="03_parametros_fatiador" src="https://github.com/user-attachments/assets/37c6434b-47cb-4f70-a234-5f90849029b9" />
 
