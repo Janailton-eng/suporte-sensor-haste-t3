@@ -98,11 +98,10 @@ Na mesma placa imprimi o suporte (Ø20 mm) e a aba de proteção, que no fatiado
 
 O suporte foi impresso com o eixo da haste na vertical, ou seja, o anel em pé.
 
-![Impressão em andamento](imagens/04_impressao_em_andamento.jpg)
-
-![Detalhe da impressão: suporte e aba](imagens/05_impressao_detalhe.jpg)
 
 <img width="787" height="1400" alt="04_impressao_em_andamento" src="https://github.com/user-attachments/assets/255214c8-60aa-4856-ae74-c389f9e4cf89" />
+
+Impressão em finalizada.
 
 **Timelapse da impressão:**
 
@@ -112,7 +111,9 @@ https://github.com/user-attachments/assets/efb8b04c-c516-4cca-891f-07671c2cf53c
 
 Com a peça pronta, conferi as medidas com o paquímetro. A foto mostra uma dessas medições: **44,42 mm**.
 
-![Medição com paquímetro](imagens/06_conferencia_paquimetro.jpg)
+Medição com paquímetro
+
+<img width="1536" height="1024" alt="Diagrama e Medição do Sensor HC-SR04" src="https://github.com/user-attachments/assets/6d4b80d7-c96e-493e-a96b-05a595a8e1c7" />
 
 ## Por que imprimir assim
 
