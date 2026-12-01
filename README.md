@@ -234,7 +234,7 @@ O padrão giroide foi selecionado por apresentar uma distribuição tridimension
 
 ## 7. Uso de inteligência artificial
 
-Durante o desenvolvimento, foi utilizado o **Claude, da Anthropic**, como ferramenta de apoio em algumas decisões de concepção mecânica.
+Durante o desenvolvimento, foi utilizado a **IA**, como ferramenta de apoio em algumas decisões de concepção mecânica.
 
 As principais contribuições foram:
 
